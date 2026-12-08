@@ -1,0 +1,285 @@
+{
+  "title": "Sportello pratiche cittadine",
+  "description": "Presentazione delle richieste inviate, del loro stato e delle relative scadenze, con strumenti per registrare e seguire le pratiche.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-attive",
+      "title": "Pratiche attive",
+      "description": "Richieste in corso con stato aggiornato e scadenza prevista.",
+      "metrics": [
+        {
+          "label": "Pratiche in corso",
+          "value": "8"
+        },
+        {
+          "label": "In attesa di verifica",
+          "value": "3"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-26051",
+          "Lumo",
+          "Permesso per insegna",
+          "In lavorazione",
+          "18/06/2026"
+        ],
+        [
+          "SP-26052",
+          "Vela",
+          "Occupazione temporanea",
+          "In attesa di verifica",
+          "19/06/2026"
+        ],
+        [
+          "SP-26053",
+          "Nubi",
+          "Accesso agli atti",
+          "Da integrare",
+          "20/06/2026"
+        ],
+        [
+          "SP-26054",
+          "Rivo",
+          "Concessione sala civica",
+          "In lavorazione",
+          "22/06/2026"
+        ],
+        [
+          "SP-26055",
+          "Talea",
+          "Autorizzazione mercato",
+          "In attesa di verifica",
+          "23/06/2026"
+        ],
+        [
+          "SP-26056",
+          "Brina",
+          "Richiesta certificazione",
+          "Da integrare",
+          "24/06/2026"
+        ],
+        [
+          "SP-26057",
+          "Onda",
+          "Permesso per insegna",
+          "In lavorazione",
+          "25/06/2026"
+        ],
+        [
+          "SP-26058",
+          "Cobalto",
+          "Occupazione temporanea",
+          "In attesa di verifica",
+          "26/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "in-scadenza",
+      "title": "Scadenze prossime",
+      "description": "Pratiche ordinate per imminenza della scadenza per agevolare il controllo operativo.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "6"
+        },
+        {
+          "label": "Scadute",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Scadenza",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "SP-26061",
+          "Lumo",
+          "Richiesta certificazione",
+          "16/06/2026",
+          "Alta"
+        ],
+        [
+          "SP-26062",
+          "Vela",
+          "Concessione sala civica",
+          "18/06/2026",
+          "Alta"
+        ],
+        [
+          "SP-26063",
+          "Nubi",
+          "Autorizzazione mercato",
+          "19/06/2026",
+          "Media"
+        ],
+        [
+          "SP-26064",
+          "Rivo",
+          "Accesso agli atti",
+          "20/06/2026",
+          "Media"
+        ],
+        [
+          "SP-26065",
+          "Talea",
+          "Permesso per insegna",
+          "21/06/2026",
+          "Media"
+        ],
+        [
+          "SP-26066",
+          "Brina",
+          "Occupazione temporanea",
+          "23/06/2026",
+          "Bassa"
+        ],
+        [
+          "SP-26067",
+          "Onda",
+          "Richiesta certificazione",
+          "25/06/2026",
+          "Bassa"
+        ],
+        [
+          "SP-26068",
+          "Cobalto",
+          "Concessione sala civica",
+          "27/06/2026",
+          "Bassa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Scadenza",
+        "Priorità"
+      ]
+    },
+    {
+      "id": "archivio-pratiche",
+      "title": "Pratiche concluse",
+      "description": "Richieste completate di recente, consultabili per esito e data di chiusura.",
+      "metrics": [
+        {
+          "label": "Concluse questo mese",
+          "value": "8"
+        },
+        {
+          "label": "Accolte",
+          "value": "6"
+        },
+        {
+          "label": "Non accolte",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Esito",
+        "Data chiusura"
+      ],
+      "rows": [
+        [
+          "SP-26031",
+          "Lumo",
+          "Accesso agli atti",
+          "Accolta",
+          "02/06/2026"
+        ],
+        [
+          "SP-26032",
+          "Vela",
+          "Richiesta certificazione",
+          "Accolta",
+          "03/06/2026"
+        ],
+        [
+          "SP-26033",
+          "Nubi",
+          "Concessione sala civica",
+          "Non accolta",
+          "04/06/2026"
+        ],
+        [
+          "SP-26034",
+          "Rivo",
+          "Occupazione temporanea",
+          "Accolta",
+          "05/06/2026"
+        ],
+        [
+          "SP-26035",
+          "Talea",
+          "Permesso per insegna",
+          "Accolta",
+          "06/06/2026"
+        ],
+        [
+          "SP-26036",
+          "Brina",
+          "Autorizzazione mercato",
+          "Non accolta",
+          "08/06/2026"
+        ],
+        [
+          "SP-26037",
+          "Onda",
+          "Accesso agli atti",
+          "Accolta",
+          "10/06/2026"
+        ],
+        [
+          "SP-26038",
+          "Cobalto",
+          "Richiesta certificazione",
+          "Accolta",
+          "12/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Oggetto",
+        "Esito",
+        "Data chiusura"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
